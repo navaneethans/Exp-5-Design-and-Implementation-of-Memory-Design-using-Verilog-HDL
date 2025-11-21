@@ -4,7 +4,7 @@ To design and simulate a RAM,ROM,FIFO using Verilog HDL, and verify its function
 Apparatus Required
 Vivado 2023.1
 Procedure
-1. Launch Vivado 2023.1
+1. Launch Vivado 2023. 
 Open Vivado and create a new project.
 2. Design the Verilog Code
 Write the Verilog code for the RAM,ROM,FIFO
